@@ -40,8 +40,8 @@ test macro-F1  : 0.9331
 
                precision    recall  f1-score   support
 
-Clear/Nominal      0.962     0.911     0.935       358
-    Jammed/PU      0.858     0.971     0.911       348
+       Normal      0.962     0.911     0.935       358
+       Jammed      0.858     0.971     0.911       348
 Severe fading      0.994     0.915     0.953       341
 
      accuracy                          0.932      1047

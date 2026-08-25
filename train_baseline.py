@@ -25,7 +25,7 @@ from sklearn.metrics import (accuracy_score, f1_score, classification_report,
 
 CLEAN = "outputs/dataset_clean.csv"
 SEED = 42
-CLASS_NAMES = {0: "Clear/Nominal", 1: "Jammed/PU", 2: "Severe fading"}
+CLASS_NAMES = {0: "Normal", 1: "Jammed", 2: "Severe fading"}
 
 LINES = []
 def log(m=""):
@@ -206,7 +206,7 @@ def main():
             ax.text(j, i, cm[i, j], ha="center", va="center", fontsize=13,
                     color="white" if cm[i, j] > cm.max() / 2 else "black")
     ax.set_xlabel("predicted"); ax.set_ylabel("actual")
-    ax.set_title("Confusion matrix — Baseline Rule-Based Model (test set)")
+    ax.set_title("Baseline Model")
     fig.colorbar(im); fig.tight_layout()
     fig.savefig("figures/confusion_matrix.png", dpi=150); plt.close(fig)
 
